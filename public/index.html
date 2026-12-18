@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kaul Digital – Fotografie</title>
+<meta name="description" content="Fotografie der besonderen ART von Peter Kaul: Tierfotografie, Portrait, besondere Anlässe und Black & White.">
+<meta name="theme-color" content="#0b0b0e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kaul Digital">
+<link rel="preconnect" href="https://image.jimcdn.com">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top" id="top">
+  <button class="top-back" id="zurueck" type="button" aria-label="Zurück" hidden>&#8249;</button>
+  <a class="top-logo" href="#/" aria-label="Zur Startseite"><img src="icons/favicon-64.png" alt=""><span>KAUL <b>DIGITAL</b></span></a>
+  <span class="top-titel" id="titel"></span>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<nav class="tabs" aria-label="Hauptmenü">
+  <a href="#/" data-tab="start"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Start</span></a>
+  <a href="#/galerien" data-tab="galerien"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span>Galerien</span></a>
+  <a href="#/kontakt" data-tab="kontakt"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg><span>Kontakt</span></a>
+  <a href="#/mehr" data-tab="mehr"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>Mehr</span></a>
+</nav>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Bildansicht" hidden>
+  <div class="lb-top">
+    <span class="lb-zahl" id="lb-zahl"></span>
+    <button type="button" id="lb-play" aria-label="Diashow starten">&#9654;</button>
+    <button type="button" id="lb-teilen" aria-label="Teilen">&#8679;</button>
+    <button type="button" id="lb-x" aria-label="Schließen">&times;</button>
+  </div>
+  <div class="lb-buehne" id="lb-buehne"><img id="lb-img" alt=""></div>
+  <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Vorheriges Bild">&#8249;</button>
+  <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Nächstes Bild">&#8250;</button>
+  <i class="lb-bar" id="lb-bar"></i>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="blitz" id="blitz" aria-hidden="true"></div>
+
+<noscript><p style="padding:40px;color:#fff">Für diese App wird JavaScript benötigt. Die Webseite findest du unter <a href="https://kaul-digital.com/" style="color:#ff6b8b">kaul-digital.com</a>.</p></noscript>
+<script src="daten.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
